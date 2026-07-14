@@ -71,13 +71,9 @@ python hangman.py
 
 ### Game Start
 
-> *(Insert screenshot here)*
-
 ![Game Start](screenshots/game-start.png)
 
 ### Winning the Game
-
-> *(Insert screenshot here)*
 
 ![Win](screenshots/win.png)
 
